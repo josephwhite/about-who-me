@@ -2,6 +2,9 @@
 
 ![Static Badge](https://img.shields.io/badge/yo-whaddup-purple)
 
-- PowerShell enjoyer (from time to time)
+- PowerShell enjoyer (from [time](https://github.com/josephwhite/Fortune.ps1) to [time](https://github.com/josephwhite/codegolf)).
 - Know the first three normal forms for databases.
-- Interested in Music Technology
+- Interests include Music Technology.
+- [Archipelago](https://archipelago.gg/) contributor.
+    - [Core](https://github.com/ArchipelagoMW/Archipelago/commits/main/?author=josephwhite)
+    - [Nodebuster](https://github.com/josephwhite/Emerlads-Nodebuster_AP_Mod)

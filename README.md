@@ -8,3 +8,4 @@
 - [Archipelago](https://archipelago.gg/) contributor.
     - [Core](https://github.com/ArchipelagoMW/Archipelago/commits/main/?author=josephwhite)
     - [Nodebuster](https://github.com/josephwhite/Emerlads-Nodebuster_AP_Mod)
+    - [Y2ROLL](https://github.com/josephwhite/Y2ROLL-mods)
